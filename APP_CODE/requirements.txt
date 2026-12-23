@@ -1,0 +1,8 @@
+# ESP32 Logic Analyzer - Desktop App Requirements (Python 3.10 or newer)
+# Install with: pip install -r requirements.txt
+
+pyqt6>=6.6.0
+pyqtgraph>=0.13.7
+numpy>=1.25.0
+# Only needed for the Serial (UART) transport:
+pyserial>=3.5
