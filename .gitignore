@@ -1,0 +1,10 @@
+.pio/
+.vscode/
+.venv*/
+__pycache__/
+build/
+dist/
+*.spec
+*.csv
+capture_*.bin
+*.log
